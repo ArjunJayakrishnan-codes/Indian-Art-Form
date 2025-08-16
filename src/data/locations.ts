@@ -46,7 +46,7 @@ export const artLocations: Location[] = [
       'Rashtrakuta court sculptors',
       'Unknown master craftsmen'
     ],
-    imageUrl: 'src/download.jpeg',
+    imageUrl: 'https://s7ap1.scene7.com/is/image/incredibleindia/ellora-caves-chhatrapati-sambhaji-nagar-maharashtra-attr-hero-5?qlt=82&ts=1727010646173',
     established: '6th Century CE'
   },
   {
