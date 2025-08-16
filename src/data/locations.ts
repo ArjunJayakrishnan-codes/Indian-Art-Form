@@ -23,7 +23,7 @@ export const artLocations: Location[] = [
       'Unknown Buddhist monks and artists',
       'Court artists of the Satavahana dynasty'
     ],
-    imageUrl: 'https://images.pexels.com/photos/13968180/pexels-photo-13968180.jpeg',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/c/c3/Ajanta_%2863%29.jpg',
     established: '2nd Century BCE'
   },
   {
@@ -92,7 +92,7 @@ export const artLocations: Location[] = [
       'Bisu Maharana (legendary architect)',
       'Eastern Ganga court sculptors'
     ],
-    imageUrl: 'https://images.pexels.com/photos/14303121/pexels-photo-14303121.jpeg',
+    imageUrl: 'https://cdn.britannica.com/19/251919-050-D3E64798/konark-sun-temple-orissa-india-unesco-heritage-site.jpg',
     established: '1250 CE'
   },
   {
@@ -115,7 +115,7 @@ export const artLocations: Location[] = [
       'Vijayanagara court architects',
       'South Indian stone carvers'
     ],
-    imageUrl: 'https://images.pexels.com/photos/8142008/pexels-photo-8142008.jpeg',
+    imageUrl: 'https://images.unsplash.com/photo-1616606484004-5ef3cc46e39d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     established: '14th Century CE'
   },
   {
@@ -162,7 +162,7 @@ export const artLocations: Location[] = [
       'Sunga period sculptors',
       'Satavahana artists'
     ],
-    imageUrl: 'https://images.pexels.com/photos/15659079/pexels-photo-15659079.jpeg',
+    imageUrl: 'https://www.shutterstock.com/image-photo/great-stupa-ancient-buddhist-monument-260nw-295945166.jpg',
     established: '3rd Century BCE'
   },
   {
@@ -186,7 +186,7 @@ export const artLocations: Location[] = [
       'Hindu stone carvers',
       'Muslim calligraphers'
     ],
-    imageUrl: 'https://images.pexels.com/photos/1603650/pexels-photo-1603650.jpeg',
+    imageUrl: 'https://miro.medium.com/v2/resize:fit:1400/0*YSj50kfuKxFKOLmL.jpg',
     established: '1571 CE'
   },
   {
@@ -210,7 +210,7 @@ export const artLocations: Location[] = [
       'Punjabi fresco painters',
       'Muslim and Hindu artisans'
     ],
-    imageUrl: 'https://images.pexels.com/photos/4666754/pexels-photo-4666754.jpeg',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7.jpg/1280px-The_Golden_Temple_of_Amrithsar_7.jpg',
     established: '1589 CE'
   },
   {
@@ -234,7 +234,7 @@ export const artLocations: Location[] = [
       'Nayak period artists',
       'Tamil stone carvers'
     ],
-    imageUrl: 'https://images.pexels.com/photos/3573550/pexels-photo-3573550.jpeg',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Meenakshi_Amman_West_Tower.jpg/1920px-Meenakshi_Amman_West_Tower.jpg',
     established: '12th Century CE'
   }
 ];
